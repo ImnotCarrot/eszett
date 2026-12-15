@@ -1,0 +1,90 @@
+[
+  {
+    "letter": "ch",
+    "sound": "Detrás de a, o, u y au es como la j española. En el resto es más suave, como una j dicha con la lengua en posición de i.",
+    "examples": [
+      { "word": "die Nacht", "translation": "la noche" },
+      { "word": "ich", "translation": "yo" }
+    ]
+  },
+  {
+    "letter": "sch",
+    "sound": "Como la sh de show.",
+    "examples": [
+      { "word": "die Schule", "translation": "la escuela" },
+      { "word": "der Fisch", "translation": "el pez" }
+    ]
+  },
+  {
+    "letter": "sp",
+    "sound": "Al principio de palabra suena shp.",
+    "examples": [
+      { "word": "der Sport", "translation": "el deporte" },
+      { "word": "das Spiel", "translation": "el juego" }
+    ]
+  },
+  {
+    "letter": "st",
+    "sound": "Al principio de palabra suena sht.",
+    "examples": [
+      { "word": "die Stadt", "translation": "la ciudad" },
+      { "word": "der Stuhl", "translation": "la silla" }
+    ]
+  },
+  {
+    "letter": "s",
+    "sound": "Al principio y delante de vocal vibra, como un zumbido. Al final es como la nuestra.",
+    "examples": [
+      { "word": "die Sonne", "translation": "el sol" },
+      { "word": "das Haus", "translation": "la casa" }
+    ]
+  },
+  {
+    "letter": "ß",
+    "sound": "Como la s española. Se llama eszett, de ahí el nombre de la web.",
+    "examples": [
+      { "word": "die Straße", "translation": "la calle" },
+      { "word": "der Fuß", "translation": "el pie" }
+    ]
+  },
+  {
+    "letter": "z",
+    "sound": "Suena ts, nunca como la z española.",
+    "examples": [
+      { "word": "die Zeit", "translation": "el tiempo" },
+      { "word": "der Zug", "translation": "el tren" }
+    ]
+  },
+  {
+    "letter": "w",
+    "sound": "Como la v inglesa, rozando el labio de abajo con los dientes.",
+    "examples": [
+      { "word": "das Wasser", "translation": "el agua" },
+      { "word": "der Wein", "translation": "el vino" }
+    ]
+  },
+  {
+    "letter": "v",
+    "sound": "Casi siempre suena f. En palabras que vienen de otros idiomas suele sonar como la w.",
+    "examples": [
+      { "word": "der Vater", "translation": "el padre" },
+      { "word": "die Vase", "translation": "el jarrón" }
+    ]
+  },
+  {
+    "letter": "j",
+    "sound": "Como la i de hielo.",
+    "examples": [
+      { "word": "ja", "translation": "sí" },
+      { "word": "das Jahr", "translation": "el año" }
+    ]
+  },
+  {
+    "letter": "h",
+    "sound": "Al principio es un soplo suave. Detrás de una vocal no suena, solo la alarga.",
+    "examples": [
+      { "word": "der Hase", "translation": "la liebre" },
+      { "word": "der Sohn", "translation": "el hijo" }
+    ]
+  }
+]

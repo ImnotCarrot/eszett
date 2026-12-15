@@ -1,5 +1,6 @@
+import LetterList from '../components/LetterList.tsx'
+import consonants from '../data/consonants.json'
 import vowels from '../data/vowels.json'
-import styles from './Phonetics.module.css'
 
 function Phonetics() {
   return (
@@ -11,23 +12,10 @@ function Phonetics() {
         consonante, y corta si van dos o más. Los puntos de ä, ö y ü se llaman umlaut y cambian el
         sonido de la letra.
       </p>
-      <ul className={styles.list}>
-        {vowels.map((vowel) => (
-          <li key={vowel.letter} className={styles.item}>
-            <span lang="de" className={styles.letter}>
-              {vowel.letter}
-            </span>
-            <div>
-              <p className={styles.sound}>{vowel.sound}</p>
-              {vowel.examples.map((example) => (
-                <p key={example.word} className={styles.example}>
-                  <strong lang="de">{example.word}</strong> {example.translation} ({example.length})
-                </p>
-              ))}
-            </div>
-          </li>
-        ))}
-      </ul>
+      <LetterList letters={vowels} />
+      <h2>Consonantes</h2>
+      <p>Solo están las que no se leen igual que en español.</p>
+      <LetterList letters={consonants} />
     </>
   )
 }
