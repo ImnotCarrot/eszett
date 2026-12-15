@@ -1,5 +1,6 @@
 import LetterList from '../components/LetterList.tsx'
 import consonants from '../data/consonants.json'
+import diphthongs from '../data/diphthongs.json'
 import vowels from '../data/vowels.json'
 
 function Phonetics() {
@@ -13,6 +14,9 @@ function Phonetics() {
         sonido de la letra.
       </p>
       <LetterList letters={vowels} />
+      <h2>Diptongos</h2>
+      <p>La ie no es un diptongo, pero la pongo aquí porque es fácil confundirla con ei.</p>
+      <LetterList letters={diphthongs} />
       <h2>Consonantes</h2>
       <p>Solo están las que no se leen igual que en español.</p>
       <LetterList letters={consonants} />

@@ -1,0 +1,42 @@
+[
+  {
+    "letter": "ei",
+    "sound": "Suena ai, como en baile.",
+    "examples": [
+      { "word": "mein", "translation": "mi" },
+      { "word": "das Ei", "translation": "el huevo" }
+    ]
+  },
+  {
+    "letter": "ie",
+    "sound": "Suena como una i larga. La e no se oye.",
+    "examples": [
+      { "word": "die Liebe", "translation": "el amor" },
+      { "word": "vier", "translation": "cuatro" }
+    ]
+  },
+  {
+    "letter": "eu",
+    "sound": "Suena oi, como en hoy.",
+    "examples": [
+      { "word": "neu", "translation": "nuevo" },
+      { "word": "Deutsch", "translation": "alemán" }
+    ]
+  },
+  {
+    "letter": "äu",
+    "sound": "Suena igual que eu. Sale mucho en los plurales de palabras con au.",
+    "examples": [
+      { "word": "die Häuser", "translation": "las casas" },
+      { "word": "die Bäume", "translation": "los árboles" }
+    ]
+  },
+  {
+    "letter": "au",
+    "sound": "Como en español, en causa.",
+    "examples": [
+      { "word": "das Auto", "translation": "el coche" },
+      { "word": "die Frau", "translation": "la mujer" }
+    ]
+  }
+]
