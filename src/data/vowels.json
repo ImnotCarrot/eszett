@@ -1,0 +1,66 @@
+[
+  {
+    "letter": "a",
+    "sound": "Como la a española.",
+    "examples": [
+      { "word": "der Tag", "translation": "el día", "length": "larga" },
+      { "word": "der Mann", "translation": "el hombre", "length": "corta" }
+    ]
+  },
+  {
+    "letter": "e",
+    "sound": "La larga es muy cerrada, casi tirando a i. La corta es más abierta que la nuestra.",
+    "examples": [
+      { "word": "der Tee", "translation": "el té", "length": "larga" },
+      { "word": "das Bett", "translation": "la cama", "length": "corta" }
+    ]
+  },
+  {
+    "letter": "i",
+    "sound": "La larga es como la i española. La corta es más relajada y se acerca a la e.",
+    "examples": [
+      { "word": "das Kino", "translation": "el cine", "length": "larga" },
+      { "word": "das Kind", "translation": "el niño o la niña", "length": "corta" }
+    ]
+  },
+  {
+    "letter": "o",
+    "sound": "La larga es cerrada, con los labios muy redondos. La corta es más abierta.",
+    "examples": [
+      { "word": "das Brot", "translation": "el pan", "length": "larga" },
+      { "word": "die Sonne", "translation": "el sol", "length": "corta" }
+    ]
+  },
+  {
+    "letter": "u",
+    "sound": "La larga es como la u española. La corta es más relajada y se acerca a la o.",
+    "examples": [
+      { "word": "der Hut", "translation": "el sombrero", "length": "larga" },
+      { "word": "die Mutter", "translation": "la madre", "length": "corta" }
+    ]
+  },
+  {
+    "letter": "ä",
+    "sound": "Como una e abierta.",
+    "examples": [
+      { "word": "der Käse", "translation": "el queso", "length": "larga" },
+      { "word": "die Hände", "translation": "las manos", "length": "corta" }
+    ]
+  },
+  {
+    "letter": "ö",
+    "sound": "Pon los labios como para decir o y di e.",
+    "examples": [
+      { "word": "schön", "translation": "bonito", "length": "larga" },
+      { "word": "zwölf", "translation": "doce", "length": "corta" }
+    ]
+  },
+  {
+    "letter": "ü",
+    "sound": "Pon los labios como para decir u y di i.",
+    "examples": [
+      { "word": "die Tür", "translation": "la puerta", "length": "larga" },
+      { "word": "fünf", "translation": "cinco", "length": "corta" }
+    ]
+  }
+]
