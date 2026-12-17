@@ -2,16 +2,16 @@ import { useState } from 'react'
 import { speak } from '../speech.ts'
 import styles from './Audio.module.css'
 
-const rates = [1, 0.5]
+const rates = ['1.0', '0.65']
 
 function Audio() {
   const [text, setText] = useState('Ich lerne Deutsch.')
-  const [rate, setRate] = useState(1)
+  const [rate, setRate] = useState(rates[0])
   const [noVoice, setNoVoice] = useState(false)
   const isEmpty = text.trim() === ''
 
   function listen() {
-    setNoVoice(!speak(text, rate))
+    setNoVoice(!speak(text, Number(rate)))
   }
 
   return (
@@ -39,7 +39,7 @@ function Audio() {
               aria-pressed={rate === value}
               onClick={() => setRate(value)}
             >
-              {value.toFixed(1)}x
+              {value}x
             </button>
           ))}
         </div>
