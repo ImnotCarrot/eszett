@@ -4,7 +4,7 @@ import styles from './Home.module.css'
 const sections = [
   { path: '/fonetica', title: 'Fonética', text: 'Cómo suena cada letra, con las que no tenemos en español.' },
   { path: '/audio', title: 'Audio', text: 'Escribes una palabra o una frase y la escuchas en alemán.' },
-  { path: '/diccionario', title: 'Diccionario', text: 'Vocabulario por temas, con su artículo y su plural.' },
+  { path: '/diccionario', title: 'Diccionario', text: 'Buscas en español o en alemán y ves artículo, plural, conjugación y ejemplos.' },
   { path: '/gramatica', title: 'Gramática', text: 'Artículos, casos, verbos y las excepciones.' },
 ]
 

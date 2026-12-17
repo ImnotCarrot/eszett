@@ -1,3 +1,4 @@
+import { Suspense } from 'react'
 import { Link, NavLink, Outlet } from 'react-router'
 import styles from './Layout.module.css'
 
@@ -16,7 +17,9 @@ function Layout() {
         </nav>
       </header>
       <main>
-        <Outlet />
+        <Suspense fallback={<p>Cargando…</p>}>
+          <Outlet />
+        </Suspense>
       </main>
     </>
   )
